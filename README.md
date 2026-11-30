@@ -75,7 +75,7 @@ Este foi meu primeiro semestre na faculdade e não tinha nenhuma experiência co
 
 * **Empresa parceira:** Fatec São José dos Campos. Os requisitos foram apresentados pela professora Juliana, com acompanhamento do professor Giuliano Bertoti.
 * **Problema:** Desenvolvedores precisavam de apoio para analisar, otimizar e entender o próprio código, com ênfase em eficiência e boas práticas.
-* **Solução:** A equipe desenvolveu o botEcho, uma IDE com suporte a inteligência artificial para análise de código. Nas sprints iniciais, o sistema foi planejado para analisar e otimizar o código, explicar trechos e recomendar boas práticas. Na Sprint 3, a IDE recebeu a integração com o GitHub para versionamento e foi preparada para ser distribuída como executável. Foram entregues a integração com o GitHub (clone e versionamento na IDE) e a geração de um executável do aplicativo.
+* **Solução:** A equipe desenvolveu o botEcho, uma IDE com suporte a inteligência artificial para análise de código. Na Sprint 3, foram entregues a integração com o GitHub para clone e versionamento e a geração de um executável do aplicativo.
 
 [GIT](https://github.com/EquipeEcho/botEcho.git)
 
@@ -105,7 +105,7 @@ Exercitei as seguintes hard skills durante esse projeto:
 
 #### Soft Skills
 
-Na terceira sprint, implementei os botões de commit da IDE. No dia seguinte, a equipe fez uma correção nesses botões, no commit "hotfix botoes commit". Esse episódio mostrou a importância de testar as funcionalidades em conjunto com o grupo, já que a correção foi necessária no dia seguinte à entrega.
+Na terceira sprint, implementei os botões de commit da IDE. No dia seguinte, a equipe fez uma correção nesses botões (commit "hotfix botoes commit"), o que mostrou a importância de testar as funcionalidades em conjunto com o grupo.
 
 ### Terceiro Semestre (2025-2)
 
@@ -163,10 +163,16 @@ Este foi o primeiro semestre em que trabalhamos com uma empresa real, a Entrenov
 
 * **Empresa parceira:** Pro4Tech.
 * **Problema:** Product Owners precisavam consultar rapidamente o conhecimento acumulado em projetos anteriores, como backlogs, requisitos, decisões e atas de reunião, que estavam espalhados em diferentes documentos.
-* **Solução:** A equipe está desenvolvendo o AI4PO, uma plataforma web com inteligência artificial e RAG (Retrieval-Augmented Generation). O sistema indexa os documentos dos projetos e permite que o PO converse com um chatbot sobre o histórico da organização, além de apoiar a criação e o refinamento de itens de backlog. O projeto está em desenvolvimento. Até novembro de 2026, já estão implementados a indexação de documentos com embeddings, o chatbot com busca nos documentos e no grafo de conhecimento, e a visualização do grafo por projeto e global.
+* **Solução:** A equipe está desenvolvendo o AI4PO, uma plataforma web com IA e RAG que indexa os documentos de projetos anteriores e permite ao PO consultar esse histórico por chatbot. Até novembro de 2026, estão implementados a indexação com embeddings, o chatbot com busca nos documentos e no grafo de conhecimento, e a visualização do grafo.
 
 <img src="https://github.com/user-attachments/assets/e33c1f92-c928-421a-a770-7652d96ae2a3" width="700" alt="Tela do AI4PO">
-<img src="https://github.com/user-attachments/assets/2352253b-166b-4850-8b88-2705cecf9d17" width="700" alt="GraphRAG"/>
+
+<details>
+<summary>Detalhes</summary>
+
+<img src="https://github.com/user-attachments/assets/2352253b-166b-4850-8b88-2705cecf9d17" width="700" alt="Visualização do GraphRAG no AI4PO">
+
+</details>
 
 #### Tecnologias Utilizadas
 
