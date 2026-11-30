@@ -39,7 +39,7 @@ Nessa seção apresento os projetos desenvolvidos durante o curso, identificados
 * **Problema:** Criar um material informativo e educacional sobre o método Scrum, de fácil entendimento para diferentes públicos.
 * **Solução:** A equipe desenvolveu o Easy Scrum, um site no formato de landing page sobre o método Scrum. Foi o primeiro projeto da equipe, com foco no aprendizado do trabalho em equipe usando a metodologia Scrum.
 
-![Página inicial do Easy Scrum](Image/easyscrum-home.png?raw=true)
+<img src="https://github.com/user-attachments/assets/702b6b06-4cd4-40ff-8eed-c95c093358a0" width="700" alt="Página inicial do Easy Scrum">
 
 [GIT](https://github.com/EquipeEcho/EasyScrum.git)
 
@@ -113,9 +113,16 @@ Na terceira sprint, implementei os botões de commit da IDE. No dia seguinte, a 
 * **Problema:** A Entrenova precisava de diagnósticos estruturados sobre as necessidades de treinamento das empresas, para gerar relatórios personalizados e validar produtos de treinamentos online.
 * **Solução:** A equipe desenvolveu o Radar Entrenova, uma plataforma de diagnóstico inteligente. As empresas respondem a questionários simplificados e aprofundados, recebem relatórios e trilhas de treinamento recomendadas por e-mail e podem contratar um plano com pagamento de taxa de adesão. A plataforma também tem um dashboard para a Entrenova acompanhar os leads e as trilhas mais escolhidas.
 
-![Tela de planos do EchoNova](Image/echonova-planos.png?raw=true)
+<img src="https://github.com/user-attachments/assets/173b72f0-c988-4e6a-9a2f-577c204a39ad" width="700" alt="Tela do EchoNova">
+
+<details>
+<summary>Detalhes</summary>
+
+<img src="https://github.com/user-attachments/assets/f839e92f-25bb-4924-ab20-02ad8cbcb373" width="700" alt="Tela adicional do EchoNova">
 
 Demonstração em vídeo: [https://www.youtube.com/watch?v=i7YsbaNFY7E&t=28s](https://www.youtube.com/watch?v=i7YsbaNFY7E&t=28s)
+
+</details>
 
 [GIT](https://github.com/EquipeEcho/EchoNova.git)
 
@@ -158,7 +165,7 @@ Este foi o primeiro semestre em que trabalhamos com uma empresa real, a Entrenov
 * **Problema:** Product Owners precisavam consultar rapidamente o conhecimento acumulado em projetos anteriores, como backlogs, requisitos, decisões e atas de reunião, que estavam espalhados em diferentes documentos.
 * **Solução:** A equipe está desenvolvendo o AI4PO, uma plataforma web com inteligência artificial e RAG (Retrieval-Augmented Generation). O sistema indexa os documentos dos projetos e permite que o PO converse com um chatbot sobre o histórico da organização, além de apoiar a criação e o refinamento de itens de backlog. O projeto está em desenvolvimento. Até novembro de 2026, já estão implementados a indexação de documentos com embeddings, o chatbot com busca nos documentos e no grafo de conhecimento, e a visualização do grafo por projeto e global.
 
-[GIT](https://github.com/dottecteam/AI4PO.git)
+<img src="https://github.com/user-attachments/assets/e33c1f92-c928-421a-a770-7652d96ae2a3" width="700" alt="Tela do AI4PO">
 
 #### Tecnologias Utilizadas
 
