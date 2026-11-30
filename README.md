@@ -200,10 +200,11 @@ As seguintes tecnologias foram utilizadas nesse projeto:
 * PostgreSQL e pgvector - banco de dados e busca vetorial de embeddings.
 * Ollama - execução local dos modelos de linguagem e embeddings.
 * Docker e Docker Compose - ambiente padronizado e isolamento dos serviços.
+* Cytoscape.js – renderização e visualização interativa dos grafos de conhecimento na interface web.
 
 #### Contribuições Pessoais
 
-Atuei como Product Owner e como desenvolvedor no projeto. Como PO, organizei o backlog do produto, com 21 user stories distribuídas em três sprints, com prioridade e estimativa definidas. No back-end, desenvolvi a pipeline de indexação de documentos: extração de texto, fatiamento em chunks com caminho hierárquico e overlap, geração de embeddings em lote com Ollama e gravação no PostgreSQL com pgvector, no modelo `ChunkIndexado`. Também implementei a ingestão do GraphRAG, o retrieval por grafo conectado ao chatbot, a visualização do grafo de conhecimento por projeto e global, e a restrição de projetos e backlog ao PO dono. Escrevi testes para essas partes e a documentação técnica da indexação e do GraphRAG. Foram 60 commits, entre agosto e novembro de 2026.
+Atuei como Product Owner e como desenvolvedor no projeto. Como PO, organizei o backlog do produto, com 21 user stories distribuídas em três sprints, com prioridade e estimativa definidas. No back-end, desenvolvi a pipeline de indexação de documentos: extração de texto, fatiamento em chunks com caminho hierárquico e overlap, geração de embeddings em lote com Ollama e gravação no PostgreSQL com pgvector, no modelo `ChunkIndexado`. Também implementei a ingestão do GraphRAG, o retrieval por grafo conectado ao chatbot e a visualização dos grafos de conhecimento por projeto e global, utilizando Cytoscape.js para renderização e interação com os elementos do grafo. Foram 60 commits, entre agosto e novembro de 2026.
 
 #### Hard Skills
 
