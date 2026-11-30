@@ -1,5 +1,3 @@
-# Kayan dos Santos da Matta
-
 <h1 align="center">Kayan dos Santos da Matta</h1>
 
 <p align="center">
