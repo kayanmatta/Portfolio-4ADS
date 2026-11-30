@@ -66,10 +66,10 @@ Atuei como desenvolvedor no Scrum Team. Implementei a página "Quem somos", as i
 
 Exercitei as seguintes hard skills durante esse projeto:
 
-* Python e Flask - Uso com autonomia.
-* HTML, CSS e Bootstrap - Uso com autonomia.
-* JavaScript - Uso com autonomia.
-* GitHub - Uso com autonomia.
+* Python e Flask - Uso com ajuda.
+* HTML, CSS e Bootstrap - Uso com ajuda.
+* JavaScript - Uso com ajuda.
+* GitHub - Uso com ajuda.
 
 #### Soft Skills
 
@@ -106,8 +106,8 @@ Atuei como desenvolvedor no Scrum Team. Trabalhei na IDE em Java, principalmente
 
 Exercitei as seguintes hard skills durante esse projeto:
 
-* Java - Uso com autonomia.
-* Ollama - Uso com autonomia.
+* Java - Uso com ajuda.
+* Ollama - Uso com ajuda.
 * GitHub e Git - Uso com autonomia.
 * Gestão de Projetos - Uso com autonomia.
 
@@ -163,8 +163,8 @@ Exercitei as seguintes hard skills durante esse projeto:
 * TypeScript - Uso com autonomia.
 * React e Next.js - Uso com autonomia.
 * Node.js - Uso com autonomia.
-* MongoDB - Uso com autonomia.
-* Ollama - Uso com autonomia.
+* MongoDB - Uso com ajuda.
+* Ollama - Uso com ajuda.
 * GitHub - Uso com autonomia.
 
 #### Soft Skills
