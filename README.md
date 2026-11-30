@@ -185,6 +185,8 @@ Este foi o primeiro semestre em que trabalhamos com uma empresa real, a Entrenov
 
 </details>
 
+[GIT](https://github.com/dottecteam/AI4PO.git)
+
 #### Tecnologias Utilizadas
 
 As seguintes tecnologias foram utilizadas nesse projeto:
