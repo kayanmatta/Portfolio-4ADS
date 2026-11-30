@@ -124,6 +124,7 @@ Durante a terceira sprint, enfrentei dificuldades para desenvolver a interface d
 <p align="center">
   <img src="https://github.com/user-attachments/assets/173b72f0-c988-4e6a-9a2f-577c204a39ad" width="700" alt="Tela do EchoNova">
 </p> 
+
 <details>
 <summary>Detalhes</summary>
 
@@ -186,7 +187,6 @@ Durante o desenvolvimento do projeto, desenvolvi minhas habilidades de comunica�
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2352253b-166b-4850-8b88-2705cecf9d17" width="700" alt="Visualização do GraphRAG no AI4PO">
 </p>
-
 </details>
 
 [GIT](https://github.com/dottecteam/AI4PO.git)
