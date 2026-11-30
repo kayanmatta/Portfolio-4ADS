@@ -73,13 +73,17 @@ Exercitei as seguintes hard skills durante esse projeto:
 
 #### Soft Skills
 
-Este foi meu primeiro semestre na faculdade e não tinha nenhuma experiência com programação. Minha principal evolução foi a capacidade de estudar por conta própria: li a documentação das ferramentas, estudei o método Scrum e busquei entender o suficiente para aplicá-lo com a equipe. Precisei aprender HTML, CSS e Bootstrap para resolver a responsividade do site. Naquele momento tudo era muito difícil, e a dedicação ao estudo foi o que permitiu entregar a parte de layout para a equipe.
+Este foi meu primeiro semestre na faculdade e eu ainda não tinha experiência com programação. Durante o projeto, precisei desenvolver minha capacidade de aprendizagem contínua e autonomia, pois tive que estudar tecnologias que ainda não conhecia, como HTML, CSS e Bootstrap, para conseguir implementar e ajustar a responsividade do site. Busquei conhecimento na documentação e em materiais de estudo por conta própria, aplicando o que aprendia diretamente no projeto. Essa experiência me ensinou a lidar com desafios técnicos mesmo quando ainda não domino as ferramentas necessárias.
 
 ### Segundo Semestre (2025-1)
 
 * **Empresa parceira:** Fatec São José dos Campos. Os requisitos foram apresentados pela professora Juliana, com acompanhamento do professor Giuliano Bertoti.
 * **Problema:** Desenvolvedores precisavam de apoio para analisar, otimizar e entender o próprio código, com ênfase em eficiência e boas práticas.
 * **Solução:** A equipe desenvolveu o botEcho, uma IDE com suporte a inteligência artificial para análise de código. Na Sprint 3, foram entregues a integração com o GitHub para clone e versionamento e a geração de um executável do aplicativo.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/cdce5900-646c-4f15-9341-093c0285e0bd" width="700" alt="Página inicial do Easy Scrum">/>
+</p>
 
 [GIT](https://github.com/EquipeEcho/botEcho.git)
 
@@ -109,13 +113,13 @@ Exercitei as seguintes hard skills durante esse projeto:
 
 #### Soft Skills
 
-Na terceira sprint, implementei os botões de commit da IDE. No dia seguinte, a equipe fez uma correção nesses botões (commit "hotfix botoes commit"), o que mostrou a importância de testar as funcionalidades em conjunto com o grupo.
+Durante a terceira sprint, enfrentei dificuldades para desenvolver a interface da IDE utilizando Java Swing e o NetBeans. Grande parte do trabalho visual precisava ser realizada dentro da própria ferramenta, o que tornou o desenvolvimento mais complexo do que eu esperava. Enfrentamos problemas com códigos que ficavam travados e dificuldades para realizar alterações na interface. Essa experiência exigiu adaptação a uma ferramenta com a qual eu ainda não tinha familiaridade e desenvolveu minha capacidade de lidar com dificuldades técnicas, investigar problemas e buscar alternativas para dar continuidade ao desenvolvimento.
 
 ### Terceiro Semestre (2025-2)
 
 * **Empresa parceira:** Entrenova, empresa de treinamentos corporativos. O professor Fernando Masanori fez a ponte com a empresa, acompanhou o repositório no GitHub e ajudou a equipe com as ideias do projeto. O professor Gerson Penha ensinou as linguagens utilizadas no projeto.
 * **Problema:** A Entrenova precisava de diagnósticos estruturados sobre as necessidades de treinamento das empresas, para gerar relatórios personalizados e validar produtos de treinamentos online.
-* **Solução:** A equipe desenvolveu o Radar Entrenova, uma plataforma de diagnóstico inteligente. As empresas respondem a questionários simplificados e aprofundados, recebem relatórios e trilhas de treinamento recomendadas por e-mail e podem contratar um plano com pagamento de taxa de adesão. A plataforma também tem um dashboard para a Entrenova acompanhar os leads e as trilhas mais escolhidas.
+* **Solução:** A equipe desenvolveu o EchoNova, uma plataforma de diagnóstico inteligente. As empresas respondem a questionários simplificados e aprofundados, recebem relatórios e trilhas de treinamento recomendadas por e-mail e podem contratar um plano com pagamento de taxa de adesão. A plataforma também tem um dashboard para a Entrenova acompanhar os leads e as trilhas mais escolhidas.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/173b72f0-c988-4e6a-9a2f-577c204a39ad" width="700" alt="Tela do EchoNova">
@@ -164,11 +168,11 @@ Exercitei as seguintes hard skills durante esse projeto:
 
 #### Soft Skills
 
-Este foi o primeiro semestre em que trabalhamos com uma empresa real, a Entrenova, e isso exigiu melhorar muito a apresentação e a comunicação da equipe com o cliente. Precisávamos pensar em como atrair o cliente para a plataforma, e por isso a equipe deu bastante atenção ao design do site.
+Por ser o primeiro projeto desenvolvido em parceria com uma empresa real, precisei desenvolver minha comunicação e minha visão sobre a experiência do usuário. Durante o desenvolvimento, percebi que não bastava construir funcionalidades tecnicamente corretas: a plataforma também precisava transmitir confiança e facilitar a utilização por parte das empresas. Por isso, participei do desenvolvimento das telas considerando a apresentação dos planos, o fluxo de cadastro e a experiência de navegação, buscando contribuir para uma plataforma mais clara e acessível aos usuários.
 
 ### Quarto Semestre (2026-2)
 
-* **Empresa parceira:** Pro4Tech.
+* **Empresa parceira:** Pro4Tech, empresa de tecnologia especializada em transformação operacional por meio de Inteligência Artificial. Atua no desenvolvimento de aplicações empresariais inteligentes, agentes de IA, automação de processos e integração de sistemas e dados.
 * **Problema:** Product Owners precisavam consultar rapidamente o conhecimento acumulado em projetos anteriores, como backlogs, requisitos, decisões e atas de reunião, que estavam espalhados em diferentes documentos.
 * **Solução:** A equipe está desenvolvendo o AI4PO, uma plataforma web com IA e RAG que indexa os documentos de projetos anteriores e permite ao PO consultar esse histórico por chatbot. Até novembro de 2026, estão implementados a indexação com embeddings, o chatbot com busca nos documentos e no grafo de conhecimento, e a visualização do grafo.
 
@@ -212,4 +216,4 @@ Exercitei as seguintes hard skills durante esse projeto:
 
 #### Soft Skills
 
-Neste semestre, assumi pela primeira vez o papel de Product Owner, o que foi um desafio. Com a experiência adquirida no estágio na Morelli Engenharia, passei a entender melhor como organizar um projeto e distribuir as tarefas, mesmo quando o trabalho é individual. Ao lidar com outros projetos de API, aprendi a analisar as facilidades de cada integrante da equipe, para entender como cada um pode render melhor e distribuir o trabalho de acordo com isso.
+Neste semestre, assumi pela primeira vez o papel de Product Owner, o que exigiu desenvolver minhas habilidades de organização e liderança. Fui responsável por estruturar o backlog, organizar as 21 user stories e distribuí-las em três sprints, considerando prioridades e estimativas. Também precisei compreender as habilidades e facilidades de cada integrante para distribuir as atividades de maneira mais adequada. Essa experiência me ajudou a entender a importância de planejar o trabalho, acompanhar as entregas e considerar as características da equipe para alcançar os objetivos do projeto.
