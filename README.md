@@ -1,7 +1,6 @@
 # Kayan dos Santos da Matta
 
-<img src="Image/kayan.jpg?raw=true" width="250" alt="Kayan dos Santos da Matta">
-
+<img src="https://github.com/user-attachments/assets/32c95022-02a0-414f-ac2f-fb244a7a73b8" width="250" alt="Kayan dos Santos da Matta">
 
 Meu nome é Kayan dos Santos da Matta e sou estudante do curso de Análise e Desenvolvimento de Sistemas da FATEC São José dos Campos, que iniciei em 2024. Sempre fui apaixonado por tecnologia desde criança. Quando tive a oportunidade de fazer o vestibular da Fatec, vi a chance de seguir na área que sempre sonhei e trabalhar com aquilo de que sempre gostei.
 
