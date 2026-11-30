@@ -82,7 +82,7 @@ Este foi meu primeiro semestre na faculdade e eu ainda não tinha experiência c
 * **Solução:** A equipe desenvolveu o botEcho, uma IDE com suporte a inteligência artificial para análise de código. Na Sprint 3, foram entregues a integração com o GitHub para clone e versionamento e a geração de um executável do aplicativo.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/cdce5900-646c-4f15-9341-093c0285e0bd" width="700" alt="Página inicial do Easy Scrum">/>
+<img src="https://github.com/user-attachments/assets/cdce5900-646c-4f15-9341-093c0285e0bd" width="700" alt="Interface da IDE botEcho">
 </p>
 
 [GIT](https://github.com/EquipeEcho/botEcho.git)
@@ -168,7 +168,7 @@ Exercitei as seguintes hard skills durante esse projeto:
 
 #### Soft Skills
 
-Por ser o primeiro projeto desenvolvido em parceria com uma empresa real, precisei desenvolver minha comunicação e minha visão sobre a experiência do usuário. Durante o desenvolvimento, percebi que não bastava construir funcionalidades tecnicamente corretas: a plataforma também precisava transmitir confiança e facilitar a utilização por parte das empresas. Por isso, participei do desenvolvimento das telas considerando a apresentação dos planos, o fluxo de cadastro e a experiência de navegação, buscando contribuir para uma plataforma mais clara e acessível aos usuários.
+Durante o desenvolvimento do projeto, desenvolvi minhas habilidades de comunicação, colaboração e foco no cliente. Mantínhamos contato com a empresa parceira por meio de um grupo no WhatsApp, onde apresentávamos nossas ideias e funcionalidades para avaliação. A partir do feedback recebido, verificávamos se as propostas estavam de acordo com as expectativas da empresa. Quando necessário, discutíamos alternativas e ajustávamos as soluções para atender melhor às necessidades do cliente. Essa experiência me ensinou a importância de ouvir diferentes perspectivas, aceitar feedbacks e compreender que o desenvolvimento de um sistema deve considerar as necessidades de quem irá utilizá-lo.
 
 ### Quarto Semestre (2026-2)
 
