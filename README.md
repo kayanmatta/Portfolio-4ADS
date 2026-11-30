@@ -166,6 +166,7 @@ Este foi o primeiro semestre em que trabalhamos com uma empresa real, a Entrenov
 * **Solução:** A equipe está desenvolvendo o AI4PO, uma plataforma web com inteligência artificial e RAG (Retrieval-Augmented Generation). O sistema indexa os documentos dos projetos e permite que o PO converse com um chatbot sobre o histórico da organização, além de apoiar a criação e o refinamento de itens de backlog. O projeto está em desenvolvimento. Até novembro de 2026, já estão implementados a indexação de documentos com embeddings, o chatbot com busca nos documentos e no grafo de conhecimento, e a visualização do grafo por projeto e global.
 
 <img src="https://github.com/user-attachments/assets/e33c1f92-c928-421a-a770-7652d96ae2a3" width="700" alt="Tela do AI4PO">
+<img src="https://github.com/user-attachments/assets/2352253b-166b-4850-8b88-2705cecf9d17" width="700" alt="GraphRAG"/>
 
 #### Tecnologias Utilizadas
 
